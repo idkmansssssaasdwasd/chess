@@ -1,0 +1,15 @@
+name: ChessChat
+version: '${version}'
+main: dev.chessplugin.ChessPlugin
+api-version: '26.1'
+description: Chess.com-style 2D chess in chat with clickable squares
+commands:
+  chess:
+    description: Play chess against another player
+    usage: /chess <challenge|accept|decline|resign|draw|board>
+    aliases: [chesschat]
+    permission: chess.play
+permissions:
+  chess.play:
+    description: Play chess
+    default: true
